@@ -1,0 +1,13 @@
+Player: Dominik Szoboszlai
+Club: Liverpool
+Competition: Premier League (EN_PR)
+Season: 2025/26
+Season ID: 777
+
+Stats
+Appearances: 34
+Goals: 6
+Assists: 5
+
+Source: examples/basic_workflow/run_workflow.py
+Retrieved on: 2026-05-10
